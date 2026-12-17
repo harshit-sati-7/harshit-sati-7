@@ -8,7 +8,7 @@ I enjoy learning by building projects and understanding how things work under th
 
 ## 🚀 Current Focus
 
-- Strengthening Data Structures and Algorithms.
+- Strengthening Data Structures and Algorithms and Problem Solving.
 - Building frontend applications using React.
 - Learning backend development and database integration.
 - Exploring Python, tokenization and LLM fundamentals.
